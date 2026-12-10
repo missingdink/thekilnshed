@@ -1,9 +1,9 @@
 <li class="mb-14">
   <div class="faq-answer">
     <h5 class="mb-2 text-red-600"><%= @question %></h5>
-    <p class=""><%== @answer %></p>
+    <p class=""><%== answer_html %></p>
     <% if @link && @button_text %>
-      <a href="<%= @link %>" class="btn btn-primary mt-4"><%= @button_text %></a>
+      <a href="<%= site_link(@link) %>" class="btn btn-primary mt-4"><%= @button_text %></a>
     <% end %>
   </div>
 </li>

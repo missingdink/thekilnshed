@@ -79,9 +79,9 @@ title: Gallery
         </div>
       </div>
     </section>
-  <% elsif Bridgetown.env.development? %>
+  <% elsif ReviewHelpers.show_drafts? %>
     <section class="px-8 md:px-12 py-8">
-      <p class="container mx-auto p-6 border-2 border-dashed border-brown-300 text-brown-700">No photos in "<%= section["heading"].presence || key.titleize %>" yet. Add one in the CMS under Gallery and set its Section. This note only shows in development.</p>
+      <p class="container mx-auto p-6 border-2 border-dashed border-brown-300 text-brown-700">No photos in "<%= section["heading"].presence || key.titleize %>" yet. Add one in the CMS under Gallery and set its Section. This note only shows where drafts are visible.</p>
     </section>
   <% end %>
 <% end %>
