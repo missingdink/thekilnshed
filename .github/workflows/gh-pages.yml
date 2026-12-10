@@ -2,6 +2,9 @@ name: Deploy to GitHub Pages
 env:
   SITE_URL: https://missingdink.github.io
   BASE_PATH: /thekilnshed/
+  # Staging: show sections marked "needs owner review" (with Draft labels)
+  # so the owners can review them. Leave this off for production.
+  SHOW_DRAFTS: "true"
 
 on:
   push:
