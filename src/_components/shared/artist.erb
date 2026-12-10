@@ -1,5 +1,4 @@
 <article class="flex flex-col">
-  <%= render Shared::ReviewFlag.new(item: @artist) %>
   <% if @featured %>
     <img src="<%= relative_url @featured["image"] %>" alt="<%= alt_for(@featured) %>" class="w-full aspect-square object-cover bg-brown-100" />
   <% end %>

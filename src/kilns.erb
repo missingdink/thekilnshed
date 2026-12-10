@@ -18,7 +18,6 @@ title: Kilns
 <section class="bg-red-600 px-12 py-20 flex flex-col md:flex-row gap-10">
   <% if intro && show_content?(intro) %>
     <div class="md:max-w-xs">
-      <%= render Shared::ReviewFlag.new(item: intro) %>
       <h3 class="text-coal-0 mb-4"><%= intro.heading %></h3>
       <p class="text-coal-0"><%= intro.body %></p>
     </div>
@@ -26,7 +25,6 @@ title: Kilns
   <ul class="flex flex-col md:flex-row w-full gap-4">
     <% kilns.each do |kiln| %>
       <li class="w-full bg-coal-0/80 p-5">
-        <%= render Shared::ReviewFlag.new(item: kiln) %>
         <% if kiln.image.present? %>
           <img src="<%= relative_url kiln.image %>" alt="<%= kiln.image_alt %>" class="mb-5" />
         <% end %>

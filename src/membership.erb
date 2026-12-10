@@ -69,7 +69,6 @@ title: Membership
 <% if joining && show_content?(joining) %>
 <section class="angle-top-left -mt-[50px] bg-coal-0 pt-32 pb-24 px-8 md:px-12">
   <div class="container mx-auto">
-    <%= render Shared::ReviewFlag.new(item: joining) %>
     <div class="flex flex-col lg:flex-row gap-6 lg:gap-16 mb-12 text-indigo-600">
       <h2 class="lg:w-1/3 md:!text-wrap"><%= joining.heading %></h2>
       <h5 class="lg:w-2/3"><%= joining.intro %></h5>
@@ -91,7 +90,6 @@ title: Membership
 <% if comparison && show_content?(comparison) && plans.any? %>
 <section class="angle-top-right -mt-[50px] bg-coal-1000 text-coal-0 pt-32 pb-24 px-8 md:px-12">
   <div class="container mx-auto">
-    <%= render Shared::ReviewFlag.new(item: comparison) %>
     <h2 class="text-lime-500 mb-12"><%= comparison.heading %></h2>
     <div class="overflow-x-auto">
       <table class="w-full min-w-[640px] text-left border-collapse">
@@ -127,7 +125,6 @@ title: Membership
 <section class="angle-top-left -mt-[50px] bg-indigo-900 text-coal-0 pt-32 pb-24 px-8 md:px-12">
   <div class="container mx-auto flex flex-col lg:flex-row gap-10 lg:gap-20">
     <div class="lg:w-1/3">
-      <%= render Shared::ReviewFlag.new(item: rules) %>
       <h2 class="text-lime-500 mb-6 md:!text-wrap"><%= rules.heading %></h2>
       <p class="text-coal-100"><%= rules.intro %></p>
     </div>
@@ -144,7 +141,6 @@ title: Membership
 <% if faq && show_content?(faq) %>
 <section class="angle-top-right -mt-[50px] bg-brown-100 pt-32 pb-24 px-8 md:px-12">
   <ul class="container mx-auto space-y-2 md:px-20">
-    <%= render Shared::ReviewFlag.new(item: faq) %>
     <h2 class="text-red-600 mb-10"><%= faq.heading %></h2>
     <% Array(faq.items).each do |item| %>
       <%= render Shared::Faq.new(question: item.question, answer: ERB::Util.html_escape(item.answer)) %>
@@ -170,10 +166,6 @@ title: Membership
       <% end %>
     </ul>
   </div>
-</section>
-<% elsif ReviewHelpers.show_drafts? %>
-<section class="bg-coal-0 py-12 px-8 md:px-12">
-  <p class="container mx-auto p-6 border-2 border-dashed border-brown-300 text-brown-700" datatest-id="testimonials-placeholder">Member quotes will appear here once they're added in the CMS under Membership, What Members Say. This note only shows where drafts are visible.</p>
 </section>
 <% end %>
 

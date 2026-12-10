@@ -144,7 +144,6 @@ title: Contact Us
 <% if visiting && show_content?(visiting) %>
 <section class="angle-top-right -mt-[50px] bg-indigo-900 text-coal-0 pt-32 pb-24 px-8 md:px-12">
   <div class="container mx-auto">
-    <%= render Shared::ReviewFlag.new(item: visiting) %>
     <h2 class="text-lime-500 mb-12"><%= visit&.heading.presence || "Plan your visit" %></h2>
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
       <% if Array(visiting.hours).any? %>

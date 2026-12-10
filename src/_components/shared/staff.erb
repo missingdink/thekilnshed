@@ -11,7 +11,6 @@
         <a href="<%= @website %>" target="_blank" class="flex flex-row items-center gap-3"><img src="<%= relative_url '/images/icons/website-blue.svg' %>" class="w-6 h-6 object-cover"/>Website</a>
       <% end %>
     </div>
-  <%= render Shared::ReviewFlag.new(item: { "needs_review" => @needs_review }) %>
   <% if @bio.present? %><p class=""><%= @bio %></p><% end %>
   </div>
 </div>
