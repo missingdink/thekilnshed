@@ -11,8 +11,8 @@ gift_card_url: ""
 
 # Social profiles. Leave a link empty to hide its icon.
 social:
-  instagram: ""
-  facebook: ""
+  instagram: "https://www.instagram.com/kilnshed/"
+  facebook: "https://www.facebook.com/kilnshed"
   youtube: ""
 
 # Visiting details shared by the About and Contact pages.

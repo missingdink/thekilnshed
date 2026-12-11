@@ -1,0 +1,12 @@
+# Redirects from the old Wix site's addresses to their new pages.
+# Copied into the build as _redirects, which Cloudflare Pages reads.
+# Format: old-path  new-path  status
+# GitHub Pages ignores this file.
+
+/workshops               /classes/#workshops     301
+/projects-6-1            /membership/            301
+/contact-3               /contact/               301
+/copy-of-contact         /contact/#newsletter    301
+/cart-page               /classes/               301
+/category/*              /classes/               301
+/product-page/*          /classes/               301

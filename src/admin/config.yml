@@ -5,8 +5,8 @@ local_backend: true
 backend:
   name: github
   branch: main
-  repo: thekilnshed
-  base_url: __OAUTH_WORKER_URL__
+  repo: missingdink/thekilnshed
+  base_url: https://decap-oauth-beflagrant.raddichio.workers.dev
   auth_endpoint: auth
 
 # Every change is saved as a draft first. Move it to "Ready" and then
