@@ -14,7 +14,7 @@ gem "bridgetown", "~> 2.2.2"
 # gem "bridgetown-routes", "~> 1.0.0", group: :bridgetown_plugins
 
 # Rack server
-gem "puma", "~> 8.0.2"
+gem "puma", "~> 8.1.3"
 
 # HTML sanitization for content from Decap
 gem "sanitize"
