@@ -8,13 +8,13 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 ####
 
 # Bridgetown core
-gem "bridgetown", "~> 2.2.2"
+gem "bridgetown", "~> 2.2.3"
 
 # File-based dynamic routing (uncomment if needed)
 # gem "bridgetown-routes", "~> 1.0.0", group: :bridgetown_plugins
 
 # Rack server
-gem "puma", "~> 8.0.2"
+gem "puma", "~> 8.2.1"
 
 # HTML sanitization for content from Decap
 gem "sanitize"
